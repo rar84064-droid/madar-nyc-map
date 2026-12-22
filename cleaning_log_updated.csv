@@ -1,4 +1,0 @@
-issue,column,found,action,reason,rows_after
-Duplicate BBL,BBL,0,No action needed,BBL uniquely identifies each tax lot,858312
-BldgArea > 0 with NumBldgs == 0,"BldgArea, NumBldgs",407,Flagged only,Possible condo/special reporting in PLUTO,858312
-Commas and non-breaking spaces in numeric area columns,"LotArea, BldgArea, ComArea, ResArea, OfficeArea, RetailArea, NumBldgs",,Stripped commas/spaces before pd.to_numeric; updated flagged count to 407,,858312
